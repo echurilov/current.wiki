@@ -5,7 +5,7 @@
 column name | data type | details
 ------------|-----------|---------
 id          | integer   | not null, primary key
-name        | string    | not null, indexed, unique
+email       | string    | not null, indexed, unique
 password    | string    | not null
 token       | string    | not null, indexed, unique
 
@@ -31,7 +31,7 @@ belongs_to:
 column name | data type | details
 ------------|-----------|---------
 id          | integer   | not null, primary key
-name        | string    | not null, indexed, unique
+email       | string    | not null, indexed, unique
 password    | string    | not null
 token       | string    | not null, indexed, unique
 
@@ -58,7 +58,7 @@ belongs_to:
 column name | data type | details
 ------------|-----------|---------
 id          | integer   | not null, primary key
-name        | string    | not null, indexed, unique
+email       | string    | not null, indexed, unique
 password    | string    | not null
 token       | string    | not null, indexed, unique
 
@@ -99,7 +99,7 @@ belongs_to:
 column name | data type | details
 ------------|-----------|---------
 id          | integer   | not null, primary key
-name        | string    | not null, indexed, unique
+email       | string    | not null, indexed, unique
 password    | string    | not null
 token       | string    | not null, indexed, unique
 
